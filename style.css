@@ -862,8 +862,7 @@ footer {
     .cta-wrapper {
         margin-left: 5vw;
         max-width: 80vw;
-        margin-bottom: 10vh;
-        height: 35vh;
+        height: 40vh;
     }
 
     .cta {
@@ -874,12 +873,7 @@ footer {
 }
 
 
-@media (max-width: 400px) {
 
-    .cta-wrapper {
-        margin-bottom: 5vh;
-    }
-}
 
 
 
