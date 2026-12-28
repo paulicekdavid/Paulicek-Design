@@ -5,9 +5,15 @@
 
 
 body {
-    font-family: "firelli-variable", sans-serif;
+    font-family: "hepta-slab", sans-serif;
     font-variant-ligatures: contextual common-ligatures;
     font-feature-settings: "calt" 1, "liga" 1;
+}
+
+.arrow-ligature {
+    font-family: "hepta-slab", sans-serif;
+    font-variant-ligatures: contextual;
+    font-feature-settings: "calt" 1;
 }
 
 
@@ -401,15 +407,15 @@ footer {
 
 
 .h1-homepage {
-    font-family: "firelli-variable", sans-serif;
-    font-variation-settings: "wght" 600;
+    font-family: "hepta-slab", sans-serif;
+    font-weight: 500;
     font-size: 2.5vw;
     color: #171717;
     line-height: 1;
     text-align: center;
     margin: 0;
     line-height: 1.1;
-    letter-spacing: -1px;
+    letter-spacing: -2px;
 }
 
 
@@ -610,8 +616,8 @@ footer {
 
 
 .h2-homepage {
-    font-family: "firelli-variable", sans-serif;
-    font-variation-settings: "wght" 600;
+    font-family: "hepta-slab", sans-serif;
+    font-weight: 500;
     font-size: 2.5vw;
     color: #171717;
     line-height: 1;
@@ -815,8 +821,8 @@ footer {
 
 
 .cta {
-    font-family: "firelli-variable", sans-serif;
-    font-variation-settings: "wght" 600;
+    font-family: "hepta-slab", sans-serif;
+    font-weight: 500;
     font-size: 2.5vw;
     color: #171717;
     line-height: 1.1;
@@ -825,8 +831,8 @@ footer {
 
 
 .cta a {
-    font-family: "firelli-variable", sans-serif;
-    font-variation-settings: "wght" 600;
+    font-family: "hepta-slab", sans-serif;
+    font-weight: 500;
     font-size: 2.5vw;
     color: #171717;
     line-height: 1;
@@ -882,8 +888,8 @@ footer {
 
 
 .h1-contact {
-    font-family: "firelli-variable", sans-serif;
-    font-variation-settings: "wght" 600;
+    font-family: "hepta-slab", sans-serif;
+    font-weight: 500;
     font-size: 2.5vw;
     color: #171717;
     margin: 0;
@@ -893,7 +899,7 @@ footer {
 
 .contact-h1-wrapper {
     height: fit-content;
-    margin-left: 5vw;
+    margin-left: 3vw;
     max-width: 90vw;
     display: flex;
     margin-bottom: 3vh;
@@ -928,6 +934,12 @@ footer {
 .br-contact {
     display: none;
 }
+
+.contact-h1-wrapper {
+    margin-left: 5vw;
+}
+
+
 }
 
 
