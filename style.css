@@ -4,6 +4,13 @@
 }
 
 
+body {
+    font-family: "firelli-variable", sans-serif;
+    font-variant-ligatures: contextual common-ligatures;
+    font-feature-settings: "calt" 1, "liga" 1;
+}
+
+
 
 .cursor {
     position: fixed;
@@ -44,7 +51,7 @@
 body {
   margin: 0;
   padding: 0;
-  background-color: #fffefb;
+  background-color: #fffff9;
 }
 
 
@@ -113,7 +120,7 @@ nav {
     letter-spacing: -1px;
     font-style: normal;
     z-index: 1000;
-    background-color: #fffefb;
+    background-color: #fffff9;
     color: #171717;
     position: fixed;
     text-transform: uppercase;
@@ -180,7 +187,7 @@ footer {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    background-color: #fffefb;
+    background-color: #fffff9;
     
 
 }
@@ -227,18 +234,7 @@ footer {
     
 }
 
-.footer-odkazy a {
-    all: unset;
-    font-family: "Geist-Mono", sans-serif;
-    font-size: 16px;
-    letter-spacing: -1px;
-    color: #171717;
-    display: flex;
-    flex-direction: column;
-    text-transform: uppercase;
 
-
-}
 
 
 .footer-odkazy p {
@@ -405,18 +401,15 @@ footer {
 
 
 .h1-homepage {
-    font-family: "Geist-Mono";
-    letter-spacing: -3px;
-    font-style: normal;
+    font-family: "firelli-variable", sans-serif;
+    font-variation-settings: "wght" 600;
     font-size: 2.5vw;
     color: #171717;
     line-height: 1;
     text-align: center;
     margin: 0;
-    line-height: 0.9;
-    text-transform: uppercase;
-    word-spacing: -5px;
- 
+    line-height: 1.1;
+    letter-spacing: -1px;
 }
 
 
@@ -617,17 +610,15 @@ footer {
 
 
 .h2-homepage {
-    font-family: "Geist-Mono";
-    letter-spacing: -3px;
-    font-style: normal;
+    font-family: "firelli-variable", sans-serif;
+    font-variation-settings: "wght" 600;
     font-size: 2.5vw;
     color: #171717;
     line-height: 1;
     text-align: center;
     margin: 0;
-    line-height: 0.9;
-    text-transform: uppercase;
-    word-spacing: -4px;
+    line-height: 1.1;
+    letter-spacing: -1px;
 }
 
 .homepage-project-img {
@@ -696,9 +687,8 @@ footer {
 @media (max-width: 750px) {
 
 .h1-homepage {
-    font-size: 35px;
-    max-width: 70vw;
-    line-height: 1.1;
+    font-size: 34px;
+    max-width: 90vw;
 }
 
 .hero-img {
@@ -712,15 +702,7 @@ footer {
 
 
 
-.h1-all-projects {
-    font-family: "Geist-Mono";
-    letter-spacing: -3px;
-    font-size: 2.5vw;
-    line-height: 1;
-    margin: 0;
-    word-spacing: -5px;
 
-}
 
 
 
@@ -815,31 +797,51 @@ footer {
 
 
 
-
-
-
-
-
-
-
-
-
-.cta a {
-    font-size: 2.5vw;
-    font-family: "Geist-Mono";
-    letter-spacing: -3px;
-    font-size: 2.5vw;
-    line-height: 1;
-    margin: 0;
+.footer-odkazy a {
+    all: unset;
+    font-family: "Geist-Mono", sans-serif;
+    font-size: 16px;
+    letter-spacing: -1px;
+    color: #171717;
+    display: flex;
+    flex-direction: column;
     text-transform: uppercase;
-    word-spacing: -5px;
+
+
 }
 
 
 
 
 
-.cta:hover {
+.cta {
+    font-family: "firelli-variable", sans-serif;
+    font-variation-settings: "wght" 600;
+    font-size: 2.5vw;
+    color: #171717;
+    line-height: 1.1;
+    letter-spacing: -1px;
+}
+
+
+.cta a {
+    font-family: "firelli-variable", sans-serif;
+    font-variation-settings: "wght" 600;
+    font-size: 2.5vw;
+    color: #171717;
+    line-height: 1;
+    text-align: center;
+    margin: 0;
+    line-height: 1.1;
+    letter-spacing: -1px;
+    text-decoration:underline;
+}
+
+
+
+
+
+.cta a:hover {
     opacity: 0.80;
     transition: 0.3s ease-in-out;
 }
@@ -853,16 +855,20 @@ footer {
 
 @media (max-width: 750px) {
     .cta a {
-        font-size: 32px;
+        font-size: 34px;
         line-height: 1.2;
-        letter-spacing: -3px;
     }
 
     .cta-wrapper {
-        margin-left: 3.5vw;
-        max-width: 94vw;
-        padding-bottom: 10vh;
+        margin-left: 5vw;
         max-width: 80vw;
+        margin-bottom: 10vh;
+        height: 35vh;
+    }
+
+    .cta {
+        font-size: 34px;
+        line-height: 1.2;
     }
 
 }
@@ -882,21 +888,18 @@ footer {
 
 
 .h1-contact {
-    font-family: "Geist-Mono";
-    letter-spacing: -3px;
+    font-family: "firelli-variable", sans-serif;
+    font-variation-settings: "wght" 600;
     font-size: 2.5vw;
-    font-feature-settings: "liga" 1;
-    font-variant-ligatures: common-ligatures;
-    line-height: 1;
+    color: #171717;
     margin: 0;
-    text-transform: uppercase;
-    word-spacing: -5px;
-
+    line-height: 1.2;
+    letter-spacing: -1px;
 }
 
 .contact-h1-wrapper {
     height: fit-content;
-    margin-left: 3vw;
+    margin-left: 5vw;
     max-width: 90vw;
     display: flex;
     margin-bottom: 3vh;
@@ -1002,7 +1005,7 @@ footer {
     border: 1px solid #171717;
     border-radius: 8px;
     padding: 14px 20px;
-    font-family: "neue-haas-grotesk-display", sans-serif;  
+    font-family: "basic-sans", sans-serif;
     font-weight: 500;
     font-size: 15px;
     color: #171717;
@@ -1065,7 +1068,7 @@ footer {
     border: 1px solid #171717;
     border-radius: 8px;
     padding: 14px 45px 14px 18px;
-    font-family: "neue-haas-grotesk-display", sans-serif;
+    font-family: "basic-sans", sans-serif;
     font-weight: 500;
     font-style: normal;
     font-size: 14px;
@@ -1288,7 +1291,7 @@ footer {
         left: 0;
         width: 100%;
         height: 60px;
-        background-color: #fffefb !important;
+        background-color: #fffff9 !important;
         border-bottom: 1px solid #171717 !important;
         z-index: 10000 !important;
     }
@@ -1337,7 +1340,7 @@ footer {
         right: 0;
         width: 45vw;              /* Controlled compact width */
         height: 100px;
-        background-color: #fffefb;
+        background-color: #fffff9;
         border-top: 1px solid #171717;
         border-bottom: 1px solid #171717;
         border-left: 1px solid #171717;
@@ -1406,4 +1409,32 @@ footer {
   .cursor {
     display: none !important;
   }
+}
+
+
+.email-copy-wrap {
+    position: relative;
+    display: inline-block;
+}
+
+.copy-badge {
+    position: absolute;
+    bottom: 130%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #111;
+    color: #fff;
+    font-size: 12px;
+    padding: 4px 8px;
+    border-radius: 4px;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    z-index: 100;
+}
+
+.email-copy-wrap.copied .copy-badge {
+    opacity: 1;
+    transform: translateX(-50%) translateY(-2px);
 }

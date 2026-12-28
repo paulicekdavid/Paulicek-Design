@@ -349,3 +349,28 @@ function scrambleToText(button, newText) {
 const lenis = new Lenis({
   autoRaf: true
 })
+
+
+
+
+
+
+
+
+
+
+document.addEventListener('DOMContentLoaded', () => {
+    const emailLink = document.querySelector('.email-copy-wrap a[href^="mailto:"]');
+    const wrap = document.querySelector('.email-copy-wrap');
+
+    if (emailLink && wrap) {
+        emailLink.addEventListener('click', () => {
+            navigator.clipboard.writeText('hello@paulicekdesign.com');
+            
+            wrap.classList.add('copied');
+            setTimeout(() => {
+                wrap.classList.remove('copied');
+            }, 2000);
+        });
+    }
+});
